@@ -159,8 +159,8 @@ h1{font-size:22px;line-height:1.2}
 .titlebar{display:block;padding-bottom:8px}
 .mflag{margin:8px 0 0;font-size:14px;border-left:3px solid var(--hks-crimson);padding:0 0 0 8px;display:flex;flex-wrap:wrap;align-items:center;column-gap:6px}
 .mflag button{font:inherit;color:var(--hks-crimson);background:none;border:0;padding:0;text-decoration:underline;min-height:44px}
-.band{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding:8px;margin:0 -12px}
-.band .pill{flex:0 0 auto;scroll-snap-align:start;min-height:44px;display:flex;align-items:center;white-space:nowrap;font-size:15px}
+/* dimension band removed on phones; the headline card still shows the dimension tag */
+.band{display:none}
 .mctl{position:sticky;top:0;z-index:30;background:#fff;padding:8px 12px;margin:0 -12px;border-bottom:1px solid var(--rule)}
 .mctl label.lbl{margin:0 0 2px}
 .mctl.off{position:static}
